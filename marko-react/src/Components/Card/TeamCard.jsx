@@ -1,6 +1,6 @@
 import React from "react";
 
-const   TeamCard = ({ name, title, image, socials }) => {
+const TeamCard = ({ name, title, subtitle, image, socials }) => {
   return (
     <div className="col">
         <div className="d-flex flex-column">
@@ -27,6 +27,7 @@ const   TeamCard = ({ name, title, image, socials }) => {
             <div className="team-profile">
                 <h4>{name}</h4>
                 <span className="title">{title}</span>
+                {subtitle && <span className="subtitle">{subtitle}</span>}
             </div>
         </div>
     </div>
