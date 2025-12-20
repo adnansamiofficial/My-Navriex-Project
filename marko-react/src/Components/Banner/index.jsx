@@ -108,7 +108,7 @@ function BannerHomeSection() {
                         <div className="d-flex flex-column gspace-2">
                             <AnimateOnScroll animation="fadeInLeft" speed="normal">
                                 <h1 className="title-heading-banner">
-                                    Amplify Your Brand with Cutting-Edge Digital Marketing
+                                    Amplify Your Brand with Creative Design & Performance Marketing
                                 </h1>
                             </AnimateOnScroll>
                             <div className="banner-heading">
@@ -118,8 +118,7 @@ function BannerHomeSection() {
                                         <div className="d-flex flex-column flex-lg-row text-lg-start text-center align-items-center gspace-5">
                                             <VideoButton videoUrl="https://www.youtube.com/embed/VhBl3dHT5SY?autoplay=1" />
                                             <p>
-                                                Watch our video reviews and see how businesses achieve success
-                                                with Marko's digital marketing solutions.
+                                                Discover how brands worldwide grow faster with Navriex through strategic branding, high-converting websites, and data-driven marketing.
                                             </p>
                                         </div>
                                     </div>
@@ -128,9 +127,8 @@ function BannerHomeSection() {
                                 <AnimateOnScroll animation="fadeInRight" speed="normal">
                                     <div className="banner-content order-lg-2 order-1">
                                         <p>
-                                            Marko empowers businesses to grow online with data driven digital
-                                            marketing, innovative branding, and performance focused strategies
-                                            trusted by top brands lorem ipsum dolor sit amet consectetur.
+                                            Navriex helps startups and growing businesses turn ideas into measurable results through 
+                                            branding, web design, and performance marketing—trusted by clients across industries and borders.
                                         </p>
                                         <div className="d-flex flex-md-row flex-column justify-content-center justify-content-lg-start align-self-center align-self-lg-start gspace-3">
                                             <a href="./about" className="btn btn-accent">

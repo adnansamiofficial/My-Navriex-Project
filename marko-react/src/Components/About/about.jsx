@@ -54,7 +54,7 @@ function AboutSection(){
                             </AnimateOnScroll>
 
                             <p>
-                                At Marko, we specialize in crafting innovative digital marketing strategies
+                                At Navriex, we specialize in crafting innovative digital marketing strategies
                                 that drive real business growth. Our about ensures your brand stays ahead
                                 in the competitive digital landscape.
                             </p>
