@@ -16,8 +16,6 @@ Navriex helps startups and businesses turn ideas into measurable growth through 
 
 ## 🛠️ Tech Stack
 
-> Adjust if needed — this is a modern default
-
 - ⚛️ React
 - ⚡ Vite
 - 🟦 TypeScript
