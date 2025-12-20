@@ -1,35 +1,35 @@
-# Navriex
+# 🚀 Navriex
 
-Official website for **Navriex** — a creative & growth agency delivering branding, web, and performance marketing solutions for global clients.
+Official website for **Navriex** — a creative & growth agency delivering branding, web, and performance marketing solutions for global clients 🌍
 
-## Overview
+## ✨ Overview
 
-Navriex helps startups and businesses turn ideas into measurable growth through design, technology, and data-driven marketing.
+Navriex helps startups and businesses turn ideas into measurable growth through design, technology, and data-driven marketing 📈
 
 **Services**
-- Branding & Visual Identity
-- Web Design & Development
-- UI/UX Design
-- Digital Marketing & CRO
-- Motion & Video Editing
-- AI Automation
+- 🎨 Branding & Visual Identity
+- 💻 Web Design & Development
+- 🧠 UI/UX Design
+- 📊 Digital Marketing & CRO
+- 🎬 Motion & Video Editing
+- 🤖 AI Automation
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 > Adjust if needed — this is a modern default
 
-- React
-- Vite
-- TypeScript
-- Tailwind CSS
-- PostCSS
-- ESLint + Prettier
+- ⚛️ React
+- ⚡ Vite
+- 🟦 TypeScript
+- 🎯 Tailwind CSS
+- 🎨 PostCSS
+- 🧹 ESLint + Prettier
 
-## Getting Started
+## 🧩 Getting Started
 
 ### Requirements
-- Node.js ≥ 18
-- npm / pnpm / yarn
+- 🟢 Node.js ≥ 18
+- 📦 npm / pnpm / yarn
 
 ### Install
 
@@ -45,7 +45,7 @@ npm install
 npm run dev
 ```
 
-Runs the app locally using Vite’s dev server.
+Runs the app locally using Vite’s dev server ⚡
 
 ### Build
 
@@ -53,7 +53,7 @@ Runs the app locally using Vite’s dev server.
 npm run build
 ```
 
-Generates an optimized production build.
+Generates an optimized production build 🏗️
 
 ### Preview Production Build
 
@@ -61,7 +61,7 @@ Generates an optimized production build.
 npm run preview
 ```
 
-## Deployment
+## 🚢 Deployment
 
 This project is deployment-ready for modern hosting platforms:
 
@@ -85,17 +85,17 @@ npm run build
 # deploy /dist
 ```
 
-## Project Goals
+## 🎯 Project Goals
 
-* Fast, SEO-ready, responsive website
-* International-first positioning
-* Clear conversion paths
-* Clean, maintainable codebase
+* ⚡ Fast, SEO-ready, responsive website
+* 🌍 International-first positioning
+* 🎯 Clear conversion paths
+* 🧼 Clean, maintainable codebase
 
-## Status
+## 📌 Status
 
-Actively maintained via GitHub.
+Actively maintained via GitHub 🧠💻
 
 ---
 
-© Navriex — Creative Design Meets Measurable Growth
+© Navriex — Creative Design Meets Measurable Growth ✨
