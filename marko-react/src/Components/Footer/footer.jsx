@@ -52,8 +52,8 @@ const Footer = () => {
                                 <div className="footer-contact-container">
                                     <h5>Contact Info</h5>
                                     <ul className="contact-list">
-                                        <li>hello@markoagency.com</li>
-                                        <li>+1 234 567 890</li>
+                                        <li>hellonavriex@gmail.com</li>
+                                        <li>+880 1918-477087</li>
                                         <li>123 Digital Street, New York, USA</li>
                                     </ul>
                                     <div className="d-flex flex-column gspace-1">
@@ -70,7 +70,7 @@ const Footer = () => {
                                                 </a>
                                             </div>
                                             <div className="social-item-wrapper">
-                                                <a href="https://instagram.com" className="social-item">
+                                                <a href="https://instagram.com/navriexint" className="social-item">
                                                     <i className="fa-brands fa-instagram"></i>
                                                 </a>
                                             </div>
@@ -89,7 +89,7 @@ const Footer = () => {
                     </div>
 
                     <div className="copyright-container">
-                        <span className="copyright">© 2025 Marko. Fox Creation All Rights Reserved.</span>
+                        <span className="copyright">© 2025 Navriex. Fox Creation All Rights Reserved.</span>
                         <div className="d-flex flex-row gspace-2">
                             <a href="#" className="legal-link">Terms of Service</a>
                             <a href="#" className="legal-link">Privacy Policy</a>
