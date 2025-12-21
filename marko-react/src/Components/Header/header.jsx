@@ -179,7 +179,7 @@ return (
                         <div className="icon-circle">
                             <i className="fa-solid fa-phone-volume"></i>
                         </div>
-                        <h6>+1 (62) 987 7543</h6>
+                        <h6>+880 1918-477087</h6>
                     </div>
                 </div>
             </div>
