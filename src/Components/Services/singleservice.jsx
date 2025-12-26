@@ -1,6 +1,7 @@
 import React from "react";
 import { services } from "../../Data/ServiceData";
 import AnimateOnScroll from "../Hooks/AnimateOnScroll";
+import CtaServiceBanner from "../Shared/CtaServiceBanner";
 
 const SingleServiceSection = () => {
     return (
@@ -152,17 +153,7 @@ const SingleServiceSection = () => {
                                     ))}
                                 </ul>
                                 </div>
-                                <div className="cta-service-banner">
-                                    <div className="spacer"></div>
-                                    <h3 className="title-heading">Transform Your Business with Navriex!</h3>
-                                    <p>
-                                        Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let's create something amazing together!
-                                    </p>
-                                    <div className="link-wrapper">
-                                        <a href="about">Read More</a>
-                                        <i className="fa-solid fa-circle-arrow-right"></i>
-                                    </div>
-                                </div>
+                                <CtaServiceBanner />
                             </div>
                         </div>
                     </div>

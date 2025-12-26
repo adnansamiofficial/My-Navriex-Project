@@ -1,5 +1,6 @@
 import React from "react";
 import { blogs } from "../../Data/BlogPostData";
+import CtaServiceBanner from "../Shared/CtaServiceBanner";
 
 const BlogPostSection = () => {
   return (
@@ -34,17 +35,7 @@ const BlogPostSection = () => {
                                 </div>
                                 ))}
                         </div>
-                        <div className="cta-service-banner">
-                            <div className="spacer"></div>
-                            <h3 className="title-heading">Transform Your Business with Navriex!</h3>
-                            <p>
-                                Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let's create something amazing together!
-                            </p>
-                            <div className="link-wrapper">
-                                <a href="about">Read More</a>
-                                <i className="fa-solid fa-circle-arrow-right"></i>
-                            </div>
-                        </div>
+                        <CtaServiceBanner />
                     </div>
                 </div>
                 <div className="col col-lg-8 order-1 order-lg-2">
