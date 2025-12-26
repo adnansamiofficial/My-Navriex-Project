@@ -1,8 +1,6 @@
 import React from "react";
 import { CONTACT_INFO } from "../Context/contactInfo";
 
-const PHONE_NUMBER = "+880 1918-477087";
-
 const Footer = () => {
   return (
     <div className="section-footer">
