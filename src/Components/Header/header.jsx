@@ -182,7 +182,7 @@ return (
                         <div className="icon-circle">
                             <i className="fa-solid fa-phone-volume"></i>
                         </div>
-                        <h6>{CONTACT_INFO.PHONE_NUMBER}</h6>
+                        <h6 style={{ fontSize: '1rem' }}>{CONTACT_INFO.PHONE_NUMBER}</h6>
                     </div>
                 </div>
             </div>
