@@ -1,7 +1,7 @@
 export const faqData = [
     {
 		id: 1,
-		question: "What services does Marko offer?",
+		question: "What services does Navriex offer?",
 		answer: "We specialize in digital marketing, including branding, social media management, content strategy, paid ads, and analytics-driven campaigns.",
     },
     {
@@ -30,4 +30,3 @@ export const faqData = [
 		answer: "Yes. Every month, you'll receive a clear and comprehensive report outlining progress, key metrics, and next steps.",
     },
 ];
-  

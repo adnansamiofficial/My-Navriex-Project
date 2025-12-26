@@ -78,7 +78,7 @@ const TestimonialSection = () => {
                                             <span>What Our Client Says</span>
                                         </div>
                                         <h2 className="title-heading">Hear from Our Satisfied Clients, Real Success Stories</h2>
-                                        <p>Discover how businesses like yours achieved outstanding growth with Marko's expert digital marketing solutions.</p>
+                                        <p>Discover how businesses like yours achieved outstanding growth with Navriex's expert digital marketing solutions.</p>
                                     </div>
                                 </div>
                             </AnimateOnScroll>

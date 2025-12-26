@@ -28,10 +28,10 @@ function ChooseUsSection(){
                                     <div className="d-flex flex-column gspace-2">
                                         <div className="sub-heading">
                                             <i className="fa-regular fa-circle-dot"></i>
-                                            <span>Why Choose Marko</span>
+                                            <span>Why Choose Navriex</span>
                                         </div>
                                         <h2 className="title-heading">Your Success is Our Mission</h2>
-                                        <p className="mb-0">In the fast-paced digital world, choosing the right marketing partner makes all the difference. At Marko, we don’t just create campaigns—we craft strategies that deliver measurable success.</p>
+                                        <p className="mb-0">In the fast-paced digital world, choosing the right marketing partner makes all the difference. At Navriex, we don’t just create campaigns—we craft strategies that deliver measurable success.</p>
                                     </div>
                                 </AnimateOnScroll>
                                 <div className="image-container">
@@ -44,7 +44,7 @@ function ChooseUsSection(){
                                                 <AnimateOnScroll animation="fadeInUp" speed="normal">
 
                                                     <div className="card card-chooseus-cta">
-                                                        <h5>Partner with Marko & take your brand to the next level.</h5>
+                                                        <h5>Partner with Navriex & take your brand to the next level.</h5>
                                                         <div className="link-wrapper">
                                                             <a href="./contact">Let's Talk Strategy</a>
                                                             <i className="fa-solid fa-circle-arrow-right"></i>
