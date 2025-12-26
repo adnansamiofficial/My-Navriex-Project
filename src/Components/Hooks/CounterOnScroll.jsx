@@ -4,7 +4,7 @@ import { useInView } from 'react-intersection-observer';
 const CounterOnScroll = ({
 target,
 suffix = '',
-duration = 2000,
+duration = 1500,
 threshold = 0.5,
 counterClassName = 'counter', // Default class untuk number
 suffixClassName = 'counter-detail', // Default class untuk suffix

@@ -22,10 +22,8 @@ function ExpertiseSection() {
                     <div className="card-expertise-wrapper">
                       <AnimateOnScroll animation="fadeInDown" speed="normal">
                         <div className="card card-expertise">
-                          <h4>Ready to Take Your Brand Further Online</h4>
-                          <p>
-                            Let's build a tailored creative and digital strategy
-                            that aligns with your business vision.
+                          <h4>Ready to Build Something That Inspires?</h4>
+                          <p>Let's create a custom strategy that turns your ideas into revenue.
                           </p>
                           <div className="d-flex align-items-center flex-row gspace-2 expertise-link">
                             <a href="./contact">Get Free Consultation</a>
@@ -54,20 +52,20 @@ function ExpertiseSection() {
                 </h2>
               </AnimateOnScroll>
               <p>
-                Navriex is a creative-first agency focused on visual storytelling, brand design, and user experience—supported by 
-                strategic marketing to help brands grow with clarity and consistency. We help businesses stand out through strong 
-                design foundations and smart digital execution.
+                Creative & Result-Driven Solutions for Your Brand At Navriex, we specialize in blending strategy, design, 
+                and digital innovation to create powerful brand experiences. 
+                Our expertise ensures your brand stands out and connects emotionally with your audience.
               </p>
               <div className="d-flex flex-column flex-md-row gspace-2">
                 <div className="expertise-list">
                   <h5>What We Do Best</h5>
                   <ul className="check-list">
-                    <li><a href="./single_services">Graphic Design & Visual Identity</a></li>
                     <li><a href="./single_services">Branding & Creative Direction</a></li>
-                    <li><a href="./single_services">Social Media Creatives & Growth</a></li>
-                    <li><a href="./single_services">Content Design & Strategy</a></li>
                     <li><a href="./single_services">Paid Ads & Campaign Design</a></li>
-                    <li><a href="./single_services">Conversion-Focused Design</a></li>
+                    <li><a href="./single_services">UI/UX Design</a></li>
+                    <li><a href="./single_services">Digital Marketing & SEO</a></li>
+                    <li><a href="./single_services">Motion & Video Editing</a></li>
+                    <li><a href="./single_services">Brand Identity Design</a></li>
                   </ul>
                 </div>
 
@@ -76,21 +74,19 @@ function ExpertiseSection() {
                     <div className="d-flex flex-row gspace-2 align-items-center">
                       <div className="d-flex flex-row align-items-center">
                         <CounterOnScroll
-                          target={10}
+                          target={120}
                           suffix="+"
                           counterClassName="counter"
                           suffixClassName="counter-detail"
                         />
                       </div>
                       <h6>
-                        Years of Experience in Creative & Digital Services
+                        Projects Completed for International Partners and Clients
                       </h6>
                     </div>
                     <p>
-                      From brand visuals to complete digital experiences, we
-                      craft design-driven solutions that help businesses
-                      communicate better, look stronger, and grow sustainably
-                      across global markets
+                      Navriex is a Dhaka-based creative and growth agency built to help brands across 
+                        North America, Europe, and Asia transform challenges into opportunities.
                     </p>
                   </div>
                 </AnimateOnScroll>
