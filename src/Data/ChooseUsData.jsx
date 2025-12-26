@@ -1,49 +1,49 @@
 export const whychooseus = [
     {
         id: 1,
-        icon: "/assets/images/Icon-2.png",
-        title: "Data-Driven Approach",
-        content: "Every decision is backed by real-time analytics for maximum impact lorem ipsum dolor sit  consectetur adipiscing elit ut elit tellus luctus nec.",
+        icon: "/assets/images/Icon-5.png",
+        title: "Creative Branding",
+        content: "Our experts design identities that connect emotionally with your audience and create long-term recognition for your business.",
         link: "#",
         speed: "fast"
     },
     {
         id: 2,
         icon: "/assets/images/icon-1.png",
-        title: "Creative & Inovative",
-        content: "Cutting-edge marketing techniques to keep you ahead of the competition lorem ipsum dolor sit awsa consectetur adipiscing elit ut elit.",
+        title: "Results-Driven Marketing",
+        content: "Experience real growth with data-backed strategies that attract, engage, and convert your audience—helping you sell faster.",
         link: "#",
         speed: "normal"
     },
     {
         id: 3,
         icon: "/assets/images/Icon-3.png",
-        title: "Transparent Reporting",
-        content: "Clear insights and performance tracking, so you always know your ROI lorem ipsum dolo consectetur adipiscing elit ut elit tellus luctus nec.",
+        title: "Transparent Collaboration",
+        content: "We use modern tools like Zoom, Notion, and Slack to collaborate in real time, ensuring transparency and efficiency from start to finish.",
         link: "#",
         speed: "slow"
     },
     {
         id: 4,
         icon: "/assets/images/Icon-2.png",
-        title: "Innovation & Integrity",
-        content: "Every decision is backed by real-time analytics for maximum impact lorem ipsum dolor sit  consectetur adipiscing elit ut elit tellus luctus nec.",
+        title: "Global Reach",
+        content: "Work with Navriex from anywhere; we cover time zones across the US, UK, EU, and Asia-Pacific for seamless international partnership.",
         link: "#",
         speed: "fast"
     },
     {
         id: 5,
         icon: "/assets/images/icon-1.png",
-        title: "Collaboration",
-        content: "Cutting-edge marketing techniques to keep you ahead of the competition lorem ipsum dolor sit awsa consectetur adipiscing elit ut elit.",
+        title: "Expert UI/UX & Web",
+        content: "From responsive websites to smooth interfaces, we build digital experiences that are fast, functional, and user-friendly.",
         link: "#",
         speed: "normal"
     },
     {
         id: 6,
         icon: "/assets/images/Icon-3.png",
-        title: "Result Driven",
-        content: "Clear insights and performance tracking, so you always know your ROI lorem ipsum dolo consectetur adipiscing elit ut elit tellus luctus nec.",
+        title: "Measurable Growth",
+        content: "We turn ideas into revenue, boasting an average 3.8x ROAS and a 47% conversion lift for our diverse global clients.",
         link: "#",
         speed: "slow"
     },
