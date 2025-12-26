@@ -1,4 +1,6 @@
 import React from "react";
+import { CONTACT_INFO } from "../Context/contactInfo";
+// Remove local PHONE_NUMBER, use CONTACT_INFO
 import ContactForm from "../Form/ContactForm";
 
 const ContactSection = () => {
@@ -27,7 +29,7 @@ const ContactSection = () => {
                                 </div>
                                 <div className="d-grid">
                                     <span>Phone Number</span>
-                                    <h5>+880 1918-477087</h5>
+                                    <h5>{CONTACT_INFO.PHONE_NUMBER}</h5>
                                 </div>
                             </div>
                             <div className="d-flex flex-column flex-md-row align-items-center text-md-start text-center gspace-2">
@@ -40,7 +42,7 @@ const ContactSection = () => {
                                 </div>
                                 <div className="d-grid">
                                     <span>Email Address</span>
-                                    <h5>hellonavriex@gmail.com</h5>
+                                    <h5>{CONTACT_INFO.EMAIL}</h5>
                                 </div>
                             </div>
                             <div className="d-flex flex-column flex-md-row align-items-center text-md-start text-center gspace-2">
@@ -53,7 +55,7 @@ const ContactSection = () => {
                                 </div>
                                 <div className="d-grid">
                                     <span>Office Address</span>
-                                    <h5>Navriex HQ - 902 Digital Lane, San Francisco, CA 94110, USA</h5>
+                                    <h5>{CONTACT_INFO.ADDRESS}</h5>
                                 </div>
                             </div>
                         </div>

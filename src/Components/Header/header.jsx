@@ -1,4 +1,7 @@
 import React from "react";
+import { CONTACT_INFO } from "../Context/contactInfo";
+
+// Remove local PHONE_NUMBER, use CONTACT_INFO
 import { NavLink } from "react-router-dom";
 import ThemeSwitcher from "../Theme/themeswitch";
 import { useNav } from "../Context/NavContext";
@@ -179,7 +182,7 @@ return (
                         <div className="icon-circle">
                             <i className="fa-solid fa-phone-volume"></i>
                         </div>
-                        <h6>+880 1918-477087</h6>
+                        <h6>{CONTACT_INFO.PHONE_NUMBER}</h6>
                     </div>
                 </div>
             </div>

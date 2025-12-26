@@ -1,4 +1,7 @@
 import React from "react";
+import { CONTACT_INFO } from "../Context/contactInfo";
+
+const PHONE_NUMBER = "+880 1918-477087";
 
 const Footer = () => {
   return (
@@ -52,9 +55,9 @@ const Footer = () => {
                                 <div className="footer-contact-container">
                                     <h5>Contact Info</h5>
                                     <ul className="contact-list">
-                                        <li>hellonavriex@gmail.com</li>
-                                        <li>+880 1918-477087</li>
-                                        <li>123 Digital Street, New York, USA</li>
+                                        <li>{CONTACT_INFO.EMAIL}</li>
+                                        <li>{CONTACT_INFO.PHONE_NUMBER}</li>
+                                        <li>{CONTACT_INFO.ALT_ADDRESS}</li>
                                     </ul>
                                     <div className="d-flex flex-column gspace-1">
                                         <h5>Social Media</h5>
