@@ -2,7 +2,7 @@ import React from "react";
 
 const CtaServiceBanner = ({
   title = "Transform Your Business with Navriex!",
-  text = "Take your digital marketing to the next level with data-driven strategies and innovative solutions. Let's create something amazing together!",
+  text = "Take your digital presence to the next level with creative strategy and growth-focused innovation. Let’s build something that inspires together!",
   linkHref = "about",
   linkText = "Read More",
 }) => {
