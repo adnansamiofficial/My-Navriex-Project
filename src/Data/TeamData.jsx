@@ -85,5 +85,4 @@ export const teamData = [
 		WhatsApp: "https://wa.me/+880 1700-921230",
 		},
 	},
-
 ];
