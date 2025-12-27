@@ -1,7 +1,7 @@
 export const teamData = [
 	{
 		id: 1,
-		name: "Shahriar Hossain",
+		name: "Shariar Hossain",
 		title: "Graphic Designing Specialist",
 		subtitle: "Founder & CEO of Navriex",
 		image: "/assets/images/2ShahriarHossain.jpg",
@@ -17,7 +17,7 @@ export const teamData = [
 		id: 2,
 		name: "Kazi Farhan",
 		title: "Graphic Designing Specialist",
-		subtitle: "Co-Founder & Managing Director of Navriex",
+		subtitle: "Co-Founder & Managing Director of Navriex  & Founder of Pixelora Studio",
 		image: "/assets/images/1KaziFarhan.jpeg",
 		socials: {
 		facebook: "https://www.facebook.com/FarhanQzr",
@@ -32,7 +32,7 @@ export const teamData = [
 		name: "Farid Hossain",
 		title: "Chief Graphic Designer of Navriex",
 		subtitle: "Digital Marketing Strategist",
-		image: "/assets/images/3FaridHossain.jpg",
+		image: "/assets/images/dummy-img-600x800.jpg",
 		socials: {
 		facebook: "facebook.com/pexelart001/",
 		instagram: "https://www.instagram.com/pexelart001/",
@@ -46,7 +46,7 @@ export const teamData = [
 		name: "Shadab Shaharia",
 		title: "Chief Project Manager of Navriex",
 		subtitle: "Brand & Design Lead",
-		image: "/assets/images/dummy-img-600x800.jpg",
+		image: "/assets/images/3FaridHossain.jpg",
 		socials: {
 		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
 		instagram: "https://instagram.com",
@@ -55,5 +55,30 @@ export const teamData = [
 		WhatsApp: "https://wa.me/+880 1700-921230",
 		},
 	},
-
+	{
+		name: "Saifullah Sardar",
+		title: "Motion & Video Editing",
+		subtitle: "",
+		image: "/assets/images/145.jpg",
+		socials: {
+		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
+		instagram: "https://instagram.com",
+		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
+		Behance: "https://www.behance.net/uizendesign",
+		WhatsApp: "https://wa.me/+880 1700-921230",
+		},
+	},
+{
+		name: "Zara Islam",
+		title: "UI/UX Designer",
+		subtitle: "",
+		image: "/assets/images/147.jpg",
+		socials: {
+		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
+		instagram: "https://instagram.com",
+		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
+		Behance: "https://www.behance.net/uizendesign",
+		WhatsApp: "https://wa.me/+880 1700-921230",
+		},
+	},
 ];

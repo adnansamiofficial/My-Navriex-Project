@@ -61,7 +61,7 @@ const Footer = () => {
                                         <h5>Social Media</h5>
                                         <div className="social-container">
                                             <div className="social-item-wrapper">
-                                                <a href="https://facebook.com" className="social-item">
+                                                <a href="https://www.facebook.com/navriexint" className="social-item">
                                                     <i className="fa-brands fa-facebook"></i>
                                                 </a>
                                             </div>
@@ -76,8 +76,8 @@ const Footer = () => {
                                                 </a>
                                             </div>
                                             <div className="social-item-wrapper">
-                                                <a href="https://linkedin.com" className="social-item">
-                                                    <i className="fa-brands fa-linkedin"></i>
+                                                <a href="https://www.behance.net/navriex" className="social-item">
+                                                    <i className="fa-brands fa-behance"></i>
                                                 </a>
                                             </div>
                                         </div>
