@@ -28,8 +28,7 @@ const DigitalProcessSection = () => {
                                 <AnimateOnScroll animation="fadeInDown" speed="normal">
                                     <div className="d-flex flex-column gspace-2 justify-content-end h-100">
                                         <p>
-                                            Our streamlined process ensures your digital growth is seamless and effective. ipsum dolor sit amet,
-                                            consectetur adipiscing elit. In ex ligula, varius at rutrum et, finibus sed felis.
+                                            Our streamlined process ensures your digital growth is seamless and effective, blending strategy and design to turn your ideas into results.
                                         </p>
                                         <div className="link-wrapper">
                                             <a href="./contact">Get Started Now</a>

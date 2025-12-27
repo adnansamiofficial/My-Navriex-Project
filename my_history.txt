@@ -1,0 +1,23 @@
+127aec8 blogpost + services done
+ecec825 blogpost + services done
+c095f18 updated the footer
+5e032cf made the banner
+1dd4604 add CtaServiceBanner component and refactor blog and service sections to use it
+9ba9f4d "why choose us" done.
+5055845 "our expertise" done
+bac5d29 jst messing around with commit messages
+e7fbf38 centralized phone number constant usage in footer component
+72dc8a4 centralized contact information using React Context API
+428d238 did a lot of work on the project, updating various components and pages to reflect the new branding and messaging for Navriex.
+bbfd0dd Change repository root to navriex-react
+0202754 Move project structure to subdirectory navriex-react
+5578c58 Updated "Our Expertise"
+09a01ca hi
+381e8c0 Update README.md
+6f28a32 Revamp README with emojis and formatting updates
+2c58ea2 Create README.md for Navriex project
+a857b06 Navriex
+df8dfc9 someone doesnt like their image 🙂
+ec068bc team members updated
+33748f2 version change
+c3bca92 first commit
