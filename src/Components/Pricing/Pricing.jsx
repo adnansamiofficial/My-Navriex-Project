@@ -35,10 +35,9 @@ function PricingPlanSection(){
 
                                 <AnimateOnScroll animation="fadeInUp" speed="normal">
                                     <div className="card card-pricing">
-                                        <h4>Starter</h4>
-                                        <p>Perfect for startups & small businesses</p>
+                                        <h4>Basic Plan</h4>
                                         <div className="d-flex flex-row gspace-1 align-items-center h-100">
-                                            <h3>$99</h3>
+                                            <h3>$299</h3>
                                             <p>/Month</p>
                                         </div>
                                         <a href="#" className="btn btn-accent">
@@ -50,9 +49,15 @@ function PricingPlanSection(){
                                             </div>
                                         </a>
                                         <ul className="check-list">
-                                            <li><a href="./single_services">Basic SEO & Marketing</a></li>
-                                            <li><a href="./single_services">Social Media Management (1 Platform)</a></li>
-                                            <li><a href="./single_services">Monthly Performance Report</a></li>
+                                            <li><a href="./single_services">Graphic Design</a></li>
+                                            <li><a href="./single_services">5 social media posts OR 1 flyer</a></li>
+                                            <li><a href="./single_services">Digital Marketing</a></li>
+                                            <li><a href="./single_services">Basic social media setup</a></li>
+                                            <li><a href="./single_services">8 posts/month</a></li>
+                                            <li><a href="./single_services">Video Editing</a></li>
+                                            <li><a href="./single_services">1 short promotional video (up to 30 sec)</a></li>
+                                            <li><a href="./single_services">Web Development</a></li>
+                                            <li><a href="./single_services">1-page landing website</a></li>
                                         </ul>
                                     </div>
                                 </AnimateOnScroll>
@@ -62,10 +67,9 @@ function PricingPlanSection(){
                             <AnimateOnScroll animation="fadeInUp" speed="slow">
                                 <div className="card card-pricing pricing-highlight">
                                     <div className="spacer" />
-                                    <h4>Enterprise</h4>
-                                    <p>Full scale marketing for maximum impact</p>
+                                    <h4>PREMIUM PLAN</h4>
                                     <div className="d-flex flex-row gspace-1 align-items-center">
-                                        <h3>$399</h3>
+                                        <h3>$899</h3>
                                         <p>/Month</p>
                                     </div>
                                     <a href="#" className="btn btn-accent">
@@ -93,12 +97,18 @@ function PricingPlanSection(){
                                     </div>
 
                                     <ul className="check-list">
-                                        <li><a href="#">Complate Digital Marketing Suite</a></li>
-                                        <li><a href="#">Paid Ads Management</a></li>
-                                        <li><a href="#">Dedicated Account Manager</a></li>
-                                        <li><a href="#">Email Marketing & Automation</a></li>
-                                        <li><a href="#">Dedicated Account Manager</a></li>
-                                        <li><a href="#">Weekly Performance insights</a></li>
+                                        <li><a href="#">Best for brands & companies</a></li>
+                                        <li><a href="#">Graphic Design</a></li>
+                                        <li><a href="#">Unlimited design requests (fair use)</a></li>
+                                        <li><a href="#">Branding support</a></li>
+                                        <li><a href="#">Digital Marketing</a></li>
+                                        <li><a href="#">Full social media management</a></li>
+                                        <li><a href="#">Ads optimization & strategy</a></li>
+                                        <li><a href="#">Video Editing</a></li>
+                                        <li><a href="#">4–6 high-quality videos</a></li>
+                                        <li><a href="#">Web Development</a></li>
+                                        <li><a href="#">Full custom website (5–10 pages)</a></li>
+                                        <li><a href="#">SEO & speed optimization</a></li>
                                     </ul>
                                 </div>
                             </AnimateOnScroll>
@@ -130,10 +140,10 @@ function PricingPlanSection(){
 
                                 <AnimateOnScroll animation="fadeInUp" speed="normal">
                                     <div className="card card-pricing">
-                                        <h4>Growth</h4>
-                                        <p>Best for growing businesses ready</p>
+                                        <h4>STANDARD PLAN  (Most Popular)</h4>
+                                        
                                         <div className="d-flex flex-row gspace-1 align-items-center h-100">
-                                            <h3>$299</h3>
+                                            <h3>$499</h3>
                                             <p>/Month</p>
                                         </div>
                                         <a href="#" className="btn btn-accent">
@@ -145,9 +155,18 @@ function PricingPlanSection(){
                                             </div>
                                         </a>
                                         <ul className="check-list">
-                                            <li><a href="./single_services">Basic SEO & Marketing</a></li>
-                                            <li><a href="./single_services">Social Media Management (1 Platform)</a></li>
-                                            <li><a href="./single_services">Monthly Performance Report</a></li>
+                                            <li><a href="./single_services">Best for growing businesses</a></li>
+                                            <li><a href="./single_services">Graphic Design</a></li>
+                                            <li><a href="./single_services">10 social media posts</a></li>
+                                            <li><a href="./single_services">2 flyers or banners</a></li>
+                                            <li><a href="./single_services">Digital Marketing</a></li>
+                                            <li><a href="./single_services">Social media management</a></li>
+                                            <li><a href="./single_services">12–15 posts/month</a></li>
+                                            <li><a href="./single_services">Basic ad setup</a></li>
+                                            <li><a href="./single_services">Video Editing</a></li>
+                                            <li><a href="./single_services">2 promo videos OR reels (up to 60 sec)</a></li>
+                                            <li><a href="./single_services">Web Development</a></li>
+                                            <li><a href="./single_services">3–5 page business website</a></li>
                                         </ul>
                                     </div>
                                 </AnimateOnScroll>
