@@ -12,7 +12,7 @@ function ExpertiseSection() {
               <div className="image-container expertise-img">
                 <AnimateOnScroll animation="fadeInUp" speed="normal">
                   <img
-                    src="/assets/images/dummy-img-600x400.jpg"
+                    src="/assets/images/dummy-img-1920x900.jpg"
                     alt="Expertise Image"
                     className="img-fluid"
                   />

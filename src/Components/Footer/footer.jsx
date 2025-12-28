@@ -16,7 +16,7 @@ const Footer = () => {
                                     </div>
                                     <h4>Driving Digital Growth with Innovation & Strategy</h4>
                                     <p>
-                                    Lorem ipsum dolor si consectetur adipiscing elit ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.
+                                    Navriex is a creative & growth agency helping brands turn ideas into revenue through branding, web, and performance marketing.
                                     </p>
                                 </div>
                             </div>

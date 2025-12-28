@@ -2,7 +2,7 @@ export const teamData = [
 	{
 		id: 1,
 		name: "Shariar Hossain",
-		title: "Graphic Designing Specialist",
+		title: "Graphic & Motion Designing Specialist",
 		subtitle: "Founder & CEO of Navriex",
 		image: "/assets/images/2ShahriarHossain.jpg",
 		socials: {
@@ -17,7 +17,7 @@ export const teamData = [
 		id: 2,
 		name: "Kazi Farhan",
 		title: "Graphic Designing Specialist",
-		subtitle: "Co-Founder & Managing Director of Navriex  & Founder of Pixelora Studio",
+		subtitle: "Co-Founder & Managing Director of Navriex",
 		image: "/assets/images/1KaziFarhan.jpeg",
 		socials: {
 		facebook: "https://www.facebook.com/FarhanQzr",
@@ -28,7 +28,35 @@ export const teamData = [
 		},
 	},
 	{
-		id: 3,
+	    id: 3,	
+	    name: "Zara Islam",
+		title: "Digital Marketing Specialist",
+		subtitle: "",
+		image: "/assets/images/147.jpg",
+		socials: {
+		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
+		instagram: "https://instagram.com",
+		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
+		Behance: "https://www.behance.net/uizendesign",
+		WhatsApp: "https://wa.me/+880 1700-921230",
+		},
+	},
+	{
+		id: 4,
+		name: "Shadab Shaharia",
+		title: "Chief Project Manager of Navriex",
+		subtitle: "Interaction Designer",
+		image: "/assets/images/3FaridHossain.jpg",
+		socials: {
+		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
+		instagram: "https://instagram.com",
+		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
+		Behance: "https://www.behance.net/uizendesign",
+		WhatsApp: "https://wa.me/+880 1700-921230",
+		},
+	},
+		{
+		id: 5,
 		name: "Farid Hossain",
 		title: "Chief Graphic Designer of Navriex",
 		subtitle: "Digital Marketing Strategist",
@@ -41,24 +69,13 @@ export const teamData = [
 		WhatsApp: "https://wa.me/01920802007",
 		},
 	},
+	
+	
 	{
-		id: 4,
-		name: "Shadab Shaharia",
-		title: "Chief Project Manager of Navriex",
-		subtitle: "Brand & Design Lead",
-		image: "/assets/images/3FaridHossain.jpg",
-		socials: {
-		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
-		instagram: "https://instagram.com",
-		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
-		Behance: "https://www.behance.net/uizendesign",
-		WhatsApp: "https://wa.me/+880 1700-921230",
-		},
-	},
-	{
+		id: 6,
 		name: "Saifullah Sardar",
 		title: "Motion & Video Editing",
-		subtitle: "",
+		subtitle: "Web Developer",
 		image: "/assets/images/145.jpg",
 		socials: {
 		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
@@ -68,17 +85,5 @@ export const teamData = [
 		WhatsApp: "https://wa.me/+880 1700-921230",
 		},
 	},
-{
-		name: "Zara Islam",
-		title: "UI/UX Designer",
-		subtitle: "",
-		image: "/assets/images/147.jpg",
-		socials: {
-		facebook: "https://facebook.comFB:https://www.facebook.com/uizendesigns",
-		instagram: "https://instagram.com",
-		linkedin: "https://www.linkedin.com/in/ui-zen-4b2741392/",
-		Behance: "https://www.behance.net/uizendesign",
-		WhatsApp: "https://wa.me/+880 1700-921230",
-		},
-	},
+
 ];
