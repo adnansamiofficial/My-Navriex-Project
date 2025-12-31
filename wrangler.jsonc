@@ -1,7 +1,8 @@
 {
-  "name": "reactjs-navriex",
+  "name": "navriex",
   "compatibility_date": "2025-12-31",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
   }
 }
